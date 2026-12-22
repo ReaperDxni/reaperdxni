@@ -24,13 +24,13 @@
  <g id="light"><circle r="23" fill="url(#flare)"/><circle r="3.5" fill="#fff"/></g>
 </defs>
 <style>
-@keyframes lift{0%,100%{transform:translateY(4px)}50%{transform:translateY(-5px)}}
-@keyframes pass{to{stroke-dashoffset:-1810}}
-@keyframes pulse{0%,100%{opacity:.42}50%{opacity:1}}
+@keyframes lift{0%,100%{transform:translateY(0px)}50%{transform:translateY(-7px)}}
+@keyframes pass{to{stroke-dashoffset:95}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.42}}
 @media(prefers-reduced-motion:no-preference){
- .planet{animation:lift 9s ease-in-out infinite}
- .orbit{animation:pass 22s linear infinite}
- .glint{animation:pulse 5s ease-in-out infinite}
+ .planet{animation:lift 4.8s ease-in-out}
+ .orbit{animation:pass 4.8s ease-out forwards}
+ .glint{animation:pulse 4.8s ease-in-out}
 }
 </style>
 <g clip-path="url(#frame)">
